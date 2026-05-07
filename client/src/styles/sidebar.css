@@ -1,0 +1,38 @@
+.sidebar {
+  width: 230px;
+  height: 100vh;
+  background: #020617;
+  color: white;
+  padding: 20px;
+  position: fixed;
+}
+
+.logo {
+  color: gold;
+  margin-bottom: 30px;
+}
+
+/* nav item */
+.nav-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  text-decoration: none;
+  color: #cbd5e1;
+  transition: 0.3s;
+}
+
+/* hover */
+.nav-item:hover {
+  background: gold;
+  color: black;
+}
+
+/* active */
+.nav-item.active {
+  background: gold;
+  color: black;
+}
